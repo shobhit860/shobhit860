@@ -1,19 +1,19 @@
 # Shobhit Gupta
 
-**Java Full Stack Developer** · Bengaluru, India
+**Java Full Stack Developer** · Bengaluru, India · Open to Java backend and full-stack roles
 
-I build web applications with Spring Boot and React. At Capgemini, I connected React interfaces to Java APIs and traced production issues from the browser through service code to SQL queries. I started my software engineering career at Tata Consultancy Services.
+[Portfolio](https://shobhit860.github.io/) · [Résumé (PDF)](https://shobhit860.github.io/Shobhit_Gupta_Full_Stack.pdf?v=20261224) · [LinkedIn](https://www.linkedin.com/in/shobhit-gupta-b40b62205/) · [LeetCode](https://leetcode.com/u/shobhit860/)
 
-## Featured project
+At **Capgemini**, I built Spring Boot REST APIs and connected them to React interfaces. I traced production bugs from the browser through Java services to SQL queries and automated UI tests with Selenium and Robot Framework. I started my career at **TCS**.
 
-### [Folio Press](https://github.com/shobhit860/folio-press) · Art print store
+## [Folio Press](https://github.com/shobhit860/folio-press) · Art print store
 
-A full-stack portfolio project with a searchable print catalog, guest and account carts, and simulated checkout. The Spring Boot service calculates totals from catalog prices and saves the order and clears the cart in a single transaction.
+I built a searchable storefront with **React, Java 21, Spring Boot and PostgreSQL**. Guests and registered shoppers have separate carts and order histories.
 
-## Tools I use
+**What happens if a shopper checks out twice?** The server locks the shopper’s record, recalculates the total from catalog prices, saves the order and clears the cart in one transaction. A repeat request finds an empty cart. An integration test verifies that only one order exists.
 
-- **Backend** — Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs
-- **Frontend** — React, JavaScript, HTML, CSS
-- **Data and testing** — PostgreSQL, SQL, Postman, Selenium WebDriver, Robot Framework
+[Try the cart demo](https://shobhit860.github.io/#projects) · [React storefront](https://github.com/shobhit860/folio-press/blob/main/web/main.jsx#L69-L85) · [Checkout logic](https://github.com/shobhit860/folio-press/blob/main/src/main/java/press/folio/StoreService.java#L59-L70) · [Integration tests](https://github.com/shobhit860/folio-press/blob/main/src/test/java/press/folio/StoreTest.java)
 
-[LinkedIn](https://www.linkedin.com/in/shobhit-gupta-b40b62205/) · [LeetCode](https://leetcode.com/u/shobhit860/)
+## Currently building
+
+**FulfillX** is a Spring Boot API that compares expected and actual seller payouts. I use Java’s `BigDecimal` to handle differences as small as one paisa and distinguish underpayments, overpayments and exact matches.
